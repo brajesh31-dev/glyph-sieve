@@ -1,0 +1,7 @@
+[
+{"id":"poster","title":"Poster proof","description":"An invented print announcement with a few deliberate spelling and spacing differences.","reference":"A blue paper kite rises.\nThe small print is clear.","draft":"A bIue paper kite rise.\nThe smallprint is clear."},
+{"id":"labels","title":"Label strip","description":"A fictional series of studio labels with missing and extra words.","reference":"Ink tray: blue\nPaper rack: cream\nStamp box: closed","draft":"Ink tray: blue blue\nPaper rack: ivory\nStamp: closed"},
+{"id":"case","title":"Case & space","description":"An invented text pair to inspect case folding and whitespace tokenization.","reference":"Quiet LANE\nThree square tiles","draft":"quiet lane   Three  square tiles"},
+{"id":"empty","title":"Empty reference","description":"An invented edge case with no reference characters; the ratio is undefined.","reference":"","draft":"draft"},
+{"id":"unicode","title":"Accented type","description":"A fictional type specimen with visibly similar but distinct Unicode code-point sequences.","reference":"Café • Å","draft":"Café • Å"}
+]
