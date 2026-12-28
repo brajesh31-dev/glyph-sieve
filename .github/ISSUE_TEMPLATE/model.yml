@@ -1,0 +1,10 @@
+name: Model or documentation correction
+description: Suggest a concrete correction to algorithm semantics.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Problem and independent expected behavior
+      description: Keep examples short, fictional and non-sensitive.
+    validations:
+      required: true
