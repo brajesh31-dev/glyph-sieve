@@ -1,0 +1,16 @@
+name: Functional issue
+description: Report a reproducible fictional text comparison problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Invented sample and mode
+      description: No actual private document, personal information or protected material.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed operation or distance
+    validations:
+      required: true
