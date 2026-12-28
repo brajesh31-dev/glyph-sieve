@@ -1,0 +1,3 @@
+# Support
+
+For a reproducible comparison problem, give a short invented reference and draft, selected mode, lowercase setting, expected distance, selected operation and actual result. For layout issues include browser version, viewport and motion preference. Never share private real documents or personal information. Consult the [model](docs/MODEL.md) for direction, tie-breaks, normalization and ratios, and [testing guide](docs/TESTING.md) for retry or pending state. Use [security guidance](SECURITY.md) for security concerns. This preview is not a professional transcription or document-verification service.
