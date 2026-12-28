@@ -62,3 +62,7 @@ Independent concept inspired by the OCR/transcription topics of the public [2025
 - [Rights notice](NOTICE.md)
 
 This source preview contains no active package release workflow or separate license grant. App choices remain in memory, and refresh discards them. No submission, cloud upload, analytics or account.
+
+## Verified deployment
+
+The [live Pages preview](https://brajesh31-dev.github.io/glyph-sieve/) was verified on 2026-12-28. The source workflow [Pages](https://github.com/brajesh31-dev/glyph-sieve/actions/runs/52272559098) and [CodeQL](https://github.com/brajesh31-dev/glyph-sieve/actions/runs/52272559142) passed. Ten public resources matched their source bytes and an unknown path returned the custom HTTP 404. Actual browser interaction confirmed the Poster proof residual changed from 3 to 2 after one replacement, restored to 3 by Undo, then reached 0 after Apply all edits; the resulting text matched the reference. The four GitHub security alert lists showed zero open findings at that check.
